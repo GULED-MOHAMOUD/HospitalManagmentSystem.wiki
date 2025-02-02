@@ -62,4 +62,12 @@ This Hospital Management System (HMS) is designed to provide a way to manage pat
 
         If the file does not exist, the system should handle the error gracefully.
 
+   ## 3.2 Data Structure & Storage
+   **Each patient record consists of:**
 
+    > ID (Integer): A patient identifier number.
+    > NAME (String): A patient's full name.
+    > Age (Integer): Patients Age.
+    > Disease(string): Description of the patient's illness.
+
+The system will use an **array** of structures to store up to **100 patient records** in memory.
