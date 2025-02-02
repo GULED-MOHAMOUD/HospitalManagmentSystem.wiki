@@ -17,5 +17,16 @@ This Hospital Management System (HMS) is designed to provide a way to manage pat
 
   **learn how to handle files:** [File handling](https://www.learncpp.com/cpp-tutorial/basic-file-io/)
 
+ ## 2. Objectives
+
+   **The main objectives of the HMS are:** 
+
+**•	Efficient Patient Record Management:** Provide a structured way to store and access patient details.
+
+**•	User-Friendly Interface:** Ensure easy navigation and clear prompts for hospital staff.
+
+**•	Data Persistence:** Allow patient records to be saved and loaded from a file for long-term storage.
+
+**•	Performance:** Ensure smooth operation for up to 100 patient records without performance degradation.
 
 
