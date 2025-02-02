@@ -29,4 +29,37 @@ This Hospital Management System (HMS) is designed to provide a way to manage pat
 
 **•	Performance:** Ensure smooth operation for up to 100 patient records without performance degradation.
 
+## 3. Functional Requirements
+
+    **3.1 User Operations**
+
+###1.	Add a Patient:
+
+     Users should be able to enter patient details including ID, Name, Age, and Disease.
+
+     The system should validate ID and Age as numeric values to prevent incorrect input.
+
+**2.View All Patients:**
+
+          The system should display a list of all saved patient records.
+
+          If no records exist, it should notify the user accordingly.
+
+**3.Search for a Patient:**
+
+     Users should be able to find a patient by ID.
+     If the ID does not exist, an appropriate message should be displayed.
+
+4.	Save Patient Data to File:
+
+      Patient records should be saved to a CSV file format (patients.txt) to ensure easy retrieval.
+
+      The system should notify the user when saving is successful.
+
+5.	Load Patient Data from File:
+
+        The system should retrieve patient records from the saved file and store them in memory for further use.
+
+        If the file does not exist, the system should handle the error gracefully.
+
 
